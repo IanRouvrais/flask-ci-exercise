@@ -1,6 +1,5 @@
 from flask import Flask, redirect, render_template, request, url_for
 
-x = 10 #so useful variable that is not used anywhere else in the code, just to test ruff's unused variable detection
 app = Flask(__name__)
 
 # In-memory database
